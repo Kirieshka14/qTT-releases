@@ -1,7 +1,7 @@
 {
-  "version": "0.5.1",
-  "title": "qTT 0.5.1",
-  "notes": "Фам Соул, Моника (DDLC), копирование комментариев без водяных знаков, открытие ссылок в системном браузере и автообновления qTT.",
-  "url": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.5.1-47.9.3-obf.apk",
-  "url_clone": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.5.1-47.9.3-clone-obf.apk"
+  "version": "0.5.2",
+  "title": "qTT 0.5.2",
+  "notes": "Исправлены невидимые иконки (карандаш/друзья/меню) в шапке профиля, добавлен порядковый номер бейджа (#N), скачивание видео в максимальном качестве без ограничений по умолчанию, все избранные стикеры в автопродлении огоньков и оптимизация кода.",
+  "url": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.5.2-47.9.3-obf.apk",
+  "url_clone": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.5.2-47.9.3-clone-obf.apk"
 }
