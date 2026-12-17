@@ -1,7 +1,7 @@
 {
-  "version": "0.6.0",
-  "title": "qTT 0.6.0",
-  "notes": "Нативная кнопка «Загрузить видео» в «Изменить фото» с системной галереей, видео-аватарки, выбор офлайн-видео ×2 (60–983040) со временем и МБ, исправлена дата выхода видео в Рекомендациях, усилена блокировка рекламы и исправлен OAuth вход.",
-  "url": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.6.0-47.9.3-obf.apk",
-  "url_clone": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.6.0-47.9.3-clone-obf.apk"
+  "version": "0.6.1",
+  "title": "qTT 0.6.1",
+  "notes": "• Исправлены нажатия на экране входа и ввод в поиске\n• Исправлены автопродление огонька, автообновление и открытие ссылок в браузере\n• Оптимизация запуска и работы, удалены плагины\n• Обычный шрифт по умолчанию, убрана кнопка перезапуска\n• Добавлена иконка TikTok You",
+  "url": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.6.1-47.9.3-obf.apk",
+  "url_clone": "https://github.com/Kirieshka14/qTT-releases/releases/latest/download/qTT-0.6.1-47.9.3-obf.apk"
 }
